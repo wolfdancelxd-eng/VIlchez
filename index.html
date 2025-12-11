@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> LibroHub — Tu librería digital</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/stylos.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <i class="fas fa-book-open"></i>
+        <span>LibroHub</span>
+      </div>
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search-input" placeholder="Buscar libros por título, autor o categoría...">
+      </div>
+      <div class="controls">
+        <button class="btn" id="theme-toggle">
+          <i class="fas fa-moon"></i> Modo Oscuro
+        </button>
+        <button class="btn btn-cart" id="cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="filters">
+      <h3><i class="fas fa-filter"></i> Filtrar libros</h3>
+      <div class="filter-group">
+        <label for="category">Categoría:</label>
+        <select id="category">
+          <option value="">Todas</option>
+          <option value="Ficción">Ficción</option>
+          <option value="Ciencia">Ciencia</option>
+          <option value="Historia">Historia</option>
+          <option value="Autoayuda">Autoayuda</option>
+        </select>
+
+        <label for="price">Precio máximo: <span id="price-value">$50</span></label>
+        <input type="range" id="price" min="10" max="100" step="5" value="50">
+
+        <label for="year">Año: <span id="year-value">2020</span></label>
+        <input type="range" id="year" min="1000" max="2025" value="2020">
+      </div>
+    </section>
+
+    <section class="book-grid" id="book-container">
+      <!-- Los libros se cargarán aquí dinámicamente -->
+       
+    </section>
+  </main>
+
+  <!-- Modal del carrito -->
+  <div id="cart-modal">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h3><i class="fas fa-shopping-cart"></i> Tu Carrito</h3>
+        <button class="close-cart" id="close-cart">&times;</button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <p id="cart-empty">Tu carrito está vacío.</p>
+      </div>
+      <div class="cart-total">
+        Total: <span id="total-amount">$0.00</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 LibroHub — Donde las historias cobran vida </p>
+    <p>Hecho con amor y mucho café.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
